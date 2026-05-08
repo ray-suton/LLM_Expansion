@@ -1,0 +1,21 @@
+{
+  "run_root": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models",
+  "prompts": "prompt_suites/mind_meaningful_vs_unigram_random_64.jsonl",
+  "groups": [
+    "mind_meaningful_32",
+    "mind_unigram_random_32"
+  ],
+  "models": [
+    "gpt2",
+    "phi4mini",
+    "mistral7b",
+    "gemma3_12b"
+  ],
+  "outputs": {
+    "layer0_final": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/combined/all_model_norm_growth_layer0_final.csv",
+    "gaps": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/combined/all_model_norm_growth_random_minus_meaningful.csv",
+    "aggregate": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/combined/all_model_norm_growth_aggregate.csv",
+    "brief": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/combined/all_model_norm_growth_brief.md",
+    "inspect": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/combined/inspect_meaningful_vs_unigram_random_norm_growth.md"
+  }
+}

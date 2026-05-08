@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "started_at": "2026-05-05T12:40:21.159217+00:00",
+  "finished_at": "2026-05-05T12:40:28.199912+00:00",
+  "config": {
+    "model": "mistralai/Mistral-7B-v0.1",
+    "prompts": "prompt_suites/mind_meaningful_vs_unigram_random_64.jsonl",
+    "out_dir": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/mistral7b_mean_pool",
+    "metrics": [
+      "raw_l2",
+      "raw_cosine",
+      "centered_l2",
+      "centered_cosine"
+    ],
+    "device": "cuda",
+    "max_length": 192,
+    "batch_size": 1,
+    "distance_block": 256,
+    "seed": 0,
+    "extraction_mode": "mean_pool",
+    "trust_remote_code": false,
+    "max_prompts": null,
+    "exact_length": null,
+    "include_embedding": true,
+    "include_final_transformer_output": true,
+    "capture_block_components": false
+  },
+  "groups": [
+    "mind_meaningful_32",
+    "mind_unigram_random_32"
+  ],
+  "prompt_count": 64,
+  "summary_rows": 66,
+  "long_rows": 2112,
+  "outputs": {
+    "summary": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/mistral7b_mean_pool/layerwise_prompt_norms_summary.csv",
+    "long": "out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/mistral7b_mean_pool/layerwise_prompt_norms_long.csv"
+  }
+}

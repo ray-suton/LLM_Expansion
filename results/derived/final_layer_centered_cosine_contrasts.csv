@@ -1,0 +1,9 @@
+contrast,extraction_mode,mean_gap,model_gaps_json
+STS-B low minus high similarity,mean_pool,0.2724851085804403,"{""gemma3_12b"": 0.31136405654251575, ""gpt2"": 0.21891798824071884, ""mistral7b"": 0.30143104679882526, ""phi4mini"": 0.25822734273970127}"
+AG News cross minus same topic,mean_pool,0.18458522390574217,"{""gemma3_12b"": 0.22350440174341202, ""gpt2"": 0.16718985885381699, ""mistral7b"": 0.21290847472846508, ""phi4mini"": 0.1347381602972746}"
+MIND random minus same category,mean_pool,0.22345176682851853,"{""gemma3_12b"": 0.26045827913497166, ""gpt2"": 0.16874652358865938, ""mistral7b"": 0.2559860391276223, ""phi4mini"": 0.20861622546282077}"
+SimLex random minus correlated words,mean_pool,0.12181112831158017,"{""gemma3_12b"": 0.200267128526203, ""gpt2"": 0.06385774297579638, ""mistral7b"": 0.22464838936444242, ""phi4mini"": -0.001528747620121118}"
+STS-B low minus high similarity,last_token,0.22732829209417105,"{""gemma3_12b"": 0.283008037135005, ""gpt2"": 0.1244856771081686, ""mistral7b"": 0.25733869709074497, ""phi4mini"": 0.24448075704276562}"
+AG News cross minus same topic,last_token,0.10901793139055371,"{""gemma3_12b"": 0.13954958319664001, ""gpt2"": 0.0073071010410785675, ""mistral7b"": 0.15102611482143402, ""phi4mini"": 0.13818892650306225}"
+MIND random minus same category,last_token,0.14756909621849895,"{""gemma3_12b"": 0.18620220967938028, ""gpt2"": 0.1372351719746514, ""mistral7b"": 0.1633644052559422, ""phi4mini"": 0.10347459796402192}"
+SimLex random minus correlated words,last_token,0.13467711126131396,"{""gemma3_12b"": 0.2531887941783475, ""gpt2"": 0.059862389920219305, ""mistral7b"": 0.27725865908207425, ""phi4mini"": -0.051601398135385224}"

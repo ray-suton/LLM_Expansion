@@ -1,0 +1,14 @@
+{
+  "model_dirs": [
+    "out/pass_2026-05-04/external_agnews_random64_component_distance_mean_pool_all_metrics/gemma3_12b_distance_512_components",
+    "out/pass_2026-05-04/external_agnews_random64_component_distance_mean_pool_all_metrics/gpt2_distance_512_components",
+    "out/pass_2026-05-04/external_agnews_random64_component_distance_mean_pool_all_metrics/mistral7b_distance_512_components",
+    "out/pass_2026-05-04/external_agnews_random64_component_distance_mean_pool_all_metrics/phi4mini_distance_512_components"
+  ],
+  "exclude_models": [],
+  "min_previous_distance": 0.0001,
+  "pair_expansion_rows": 6999552,
+  "family_summary_rows": 13392,
+  "pair_expansion_rates": "out/pass_2026-05-04/expansion_rates_agnews_random64_components_mean_pool_all_metrics/layerwise_pair_expansion_rates.csv",
+  "family_expansion_summary": "out/pass_2026-05-04/expansion_rates_agnews_random64_components_mean_pool_all_metrics/layerwise_family_expansion_summary.csv"
+}

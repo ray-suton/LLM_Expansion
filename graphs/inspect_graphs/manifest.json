@@ -1,0 +1,285 @@
+{
+  "description": "Pairwise raw family centered-cosine layer traces for the 512-prompt AG News random-cloud run.",
+  "metric": "centered_cosine",
+  "ag_news_random_cloud_mean": {
+    "family": "ag_news_random_64_stratified",
+    "all_pairs": 2016,
+    "within_label_pairs": 480,
+    "between_label_pairs": 1536,
+    "calculation": "For each model, extraction mode, and layer, take the arithmetic mean of centered-cosine distances over all unordered pairs in the 64-prompt AG News stratified cloud.",
+    "centering": "The centered-cosine distances are centered with the AG News random-cloud family centroid for this family."
+  },
+  "source_roots": [
+    "out/pass_2026-04-29/external_agnews_random64_full_model_distance_mean_pool",
+    "out/pass_2026-04-29/external_agnews_random64_full_model_distance_last_token"
+  ],
+  "layout": "insepct_graphs/{mean-pool,last-token}/{model_slug}/{comparison}.png",
+  "comparisons": [
+    {
+      "slug": "stsb_high_vs_low",
+      "title": "STS-B high vs low",
+      "families": [
+        "stsb_high_similarity",
+        "stsb_low_similarity"
+      ],
+      "interpretation": "baseline sentence similarity control"
+    },
+    {
+      "slug": "ag_same_vs_cross",
+      "title": "AG News same topic vs cross topic",
+      "families": [
+        "ag_news_same_topic",
+        "ag_news_cross_topic"
+      ],
+      "interpretation": "baseline article topic control"
+    },
+    {
+      "slug": "ag_main_groups_random64",
+      "title": "AG News same/cross topic vs random cloud",
+      "families": [
+        "ag_news_same_topic",
+        "ag_news_cross_topic",
+        "ag_news_random_64_stratified"
+      ],
+      "interpretation": "main AG News 64-prompt families plus the 64-prompt random all-pairs cloud"
+    },
+    {
+      "slug": "word_correlated_vs_random",
+      "title": "Word correlated vs random",
+      "families": [
+        "word_correlated",
+        "word_random"
+      ],
+      "interpretation": "baseline lexical similarity control"
+    },
+    {
+      "slug": "mind_same_vs_random_article",
+      "title": "MIND same article vs random article",
+      "families": [
+        "mind_news_same_category",
+        "mind_news_random_64_category"
+      ],
+      "interpretation": "experiment article coherence vs cross-subcategory null"
+    },
+    {
+      "slug": "ag_random64_within_between",
+      "title": "AG News random cloud within-label vs between-label split",
+      "families": [
+        "ag_news_random_64_stratified"
+      ],
+      "interpretation": "dataset-native AG News background cloud split internally by label relation; compared only against its own all-pairs cloud baseline"
+    }
+  ],
+  "graphs": [
+    "mean-pool/gpt2/stsb_high_vs_low.png",
+    "mean-pool/gpt2/ag_same_vs_cross.png",
+    "mean-pool/gpt2/ag_main_groups_random64.png",
+    "mean-pool/gpt2/word_correlated_vs_random.png",
+    "mean-pool/gpt2/mind_same_vs_random_article.png",
+    "mean-pool/phi4mini/stsb_high_vs_low.png",
+    "mean-pool/phi4mini/ag_same_vs_cross.png",
+    "mean-pool/phi4mini/ag_main_groups_random64.png",
+    "mean-pool/phi4mini/word_correlated_vs_random.png",
+    "mean-pool/phi4mini/mind_same_vs_random_article.png",
+    "mean-pool/mistral7b/stsb_high_vs_low.png",
+    "mean-pool/mistral7b/ag_same_vs_cross.png",
+    "mean-pool/mistral7b/ag_main_groups_random64.png",
+    "mean-pool/mistral7b/word_correlated_vs_random.png",
+    "mean-pool/mistral7b/mind_same_vs_random_article.png",
+    "mean-pool/gemma3_12b/stsb_high_vs_low.png",
+    "mean-pool/gemma3_12b/ag_same_vs_cross.png",
+    "mean-pool/gemma3_12b/ag_main_groups_random64.png",
+    "mean-pool/gemma3_12b/word_correlated_vs_random.png",
+    "mean-pool/gemma3_12b/mind_same_vs_random_article.png",
+    "mean-pool/gpt2/ag_random64_within_between.png",
+    "mean-pool/phi4mini/ag_random64_within_between.png",
+    "mean-pool/mistral7b/ag_random64_within_between.png",
+    "mean-pool/gemma3_12b/ag_random64_within_between.png",
+    "last-token/gpt2/stsb_high_vs_low.png",
+    "last-token/gpt2/ag_same_vs_cross.png",
+    "last-token/gpt2/ag_main_groups_random64.png",
+    "last-token/gpt2/word_correlated_vs_random.png",
+    "last-token/gpt2/mind_same_vs_random_article.png",
+    "last-token/phi4mini/stsb_high_vs_low.png",
+    "last-token/phi4mini/ag_same_vs_cross.png",
+    "last-token/phi4mini/ag_main_groups_random64.png",
+    "last-token/phi4mini/word_correlated_vs_random.png",
+    "last-token/phi4mini/mind_same_vs_random_article.png",
+    "last-token/mistral7b/stsb_high_vs_low.png",
+    "last-token/mistral7b/ag_same_vs_cross.png",
+    "last-token/mistral7b/ag_main_groups_random64.png",
+    "last-token/mistral7b/word_correlated_vs_random.png",
+    "last-token/mistral7b/mind_same_vs_random_article.png",
+    "last-token/gemma3_12b/stsb_high_vs_low.png",
+    "last-token/gemma3_12b/ag_same_vs_cross.png",
+    "last-token/gemma3_12b/ag_main_groups_random64.png",
+    "last-token/gemma3_12b/word_correlated_vs_random.png",
+    "last-token/gemma3_12b/mind_same_vs_random_article.png",
+    "last-token/gpt2/ag_random64_within_between.png",
+    "last-token/phi4mini/ag_random64_within_between.png",
+    "last-token/mistral7b/ag_random64_within_between.png",
+    "last-token/gemma3_12b/ag_random64_within_between.png"
+  ],
+  "pca_layer_snapshots": [
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/all_families_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/stsb_high_similarity_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/stsb_low_similarity_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/ag_news_same_topic_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/ag_news_cross_topic_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/ag_news_random_64_stratified_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/word_correlated_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/word_random_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/mind_news_same_category_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "phi4mini",
+      "size": "mid",
+      "layers": "0,1,16,32",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/phi4mini/families/mind_news_random_64_category_layers_0-1-16-32_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/all_families_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/stsb_high_similarity_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/stsb_low_similarity_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/ag_news_same_topic_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/ag_news_cross_topic_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/ag_news_random_64_stratified_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/word_correlated_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/word_random_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/mind_news_same_category_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    },
+    {
+      "slug": "gemma3_12b",
+      "size": "big",
+      "layers": "0,1,24,48",
+      "pca_scope": "per_layer",
+      "point_transform": "centered_unit",
+      "figure": "pca_layers/gemma3_12b/families/mind_news_random_64_category_layers_0-1-24-48_mean_pool_centered_unit_per_layer_pca.png"
+    }
+  ]
+}

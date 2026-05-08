@@ -1,0 +1,77 @@
+[
+  {
+    "status": "ok",
+    "returncode": 0,
+    "extraction_mode": "last_token",
+    "started_at": "2026-04-29T14:20:57.881695+00:00",
+    "finished_at": "2026-04-29T14:21:17.535050+00:00",
+    "spec": {
+      "batch_size": 8,
+      "trust_remote_code": false
+    }
+  },
+  {
+    "model": "openai-community/gpt2",
+    "slug": "gpt2",
+    "status": "ok",
+    "returncode": 0,
+    "out_dir": "out/pass_2026-04-29/external_agnews_random64_full_model_distance_last_token/gpt2_distance_512",
+    "extraction_mode": "last_token",
+    "started_at": "2026-04-29T14:21:17.536393+00:00",
+    "finished_at": "2026-04-29T14:21:34.472978+00:00",
+    "spec": {
+      "model": "openai-community/gpt2",
+      "slug": "gpt2",
+      "batch_size": 8,
+      "trust_remote_code": false
+    }
+  },
+  {
+    "model": "microsoft/Phi-4-mini-instruct",
+    "slug": "phi4mini",
+    "status": "ok",
+    "returncode": 0,
+    "out_dir": "out/pass_2026-04-29/external_agnews_random64_full_model_distance_last_token/phi4mini_distance_512",
+    "extraction_mode": "last_token",
+    "started_at": "2026-04-29T14:21:34.474203+00:00",
+    "finished_at": "2026-04-29T14:22:16.336560+00:00",
+    "spec": {
+      "model": "microsoft/Phi-4-mini-instruct",
+      "slug": "phi4mini",
+      "batch_size": 1,
+      "trust_remote_code": false
+    }
+  },
+  {
+    "model": "mistralai/Mistral-7B-v0.1",
+    "slug": "mistral7b",
+    "status": "ok",
+    "returncode": 0,
+    "out_dir": "out/pass_2026-04-29/external_agnews_random64_full_model_distance_last_token/mistral7b_distance_512",
+    "extraction_mode": "last_token",
+    "started_at": "2026-04-29T14:22:16.337783+00:00",
+    "finished_at": "2026-04-29T14:23:12.794845+00:00",
+    "spec": {
+      "model": "mistralai/Mistral-7B-v0.1",
+      "slug": "mistral7b",
+      "batch_size": 1,
+      "trust_remote_code": false
+    }
+  },
+  {
+    "model": "google/gemma-3-12b-pt",
+    "slug": "gemma3_12b",
+    "status": "ok",
+    "returncode": 0,
+    "out_dir": "out/pass_2026-04-29/external_agnews_random64_full_model_distance_last_token/gemma3_12b_distance_512",
+    "extraction_mode": "last_token",
+    "started_at": "2026-04-29T14:23:12.796630+00:00",
+    "finished_at": "2026-04-29T14:24:26.712613+00:00",
+    "spec": {
+      "model": "google/gemma-3-12b-pt",
+      "slug": "gemma3_12b",
+      "batch_size": 1,
+      "trust_remote_code": false
+    }
+  }
+]
