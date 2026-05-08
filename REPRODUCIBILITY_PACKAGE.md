@@ -44,3 +44,23 @@ Run a current full distance pass:
   --run_label distance_512 \
   --extraction_mode mean_pool
 ```
+
+Run the full four-model contrast-centered cosine policy:
+
+```bash
+./.venv/bin/python scripts/run_contrast_centered_cosine_probe.py \
+  --prompts prompt_suites/external_prompt_suite_stsb_agnews_words_512.jsonl \
+  --out_dir out/pass_2026-05-08/contrast_centered_cosine_full_4model \
+  --models gpt2 phi4mini mistral7b gemma3_12b \
+  --extraction_mode mean_pool
+```
+
+The checked-in full-policy outputs are:
+
+```text
+out/pass_2026-05-08/contrast_centered_cosine_full_4model/
+results/derived/contrast_centered_cosine_final_layer_gaps_full_4model.csv
+results/derived/contrast_centered_cosine_layerwise_summary_full_4model.csv
+paper_scripts/figures/main_fig2_centered_cosine_results.png
+paper_scripts/figures/appendix/appendix_centered_cosine_comparisons.png
+```

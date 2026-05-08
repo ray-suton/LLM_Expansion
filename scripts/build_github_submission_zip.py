@@ -30,6 +30,7 @@ RESULT_ROOTS = [
     Path("out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models"),
     Path("out/pass_2026-05-05/mind_random_vs_same_existing_summary"),
     Path("out/pass_2026-05-04/expansion_rates_agnews_random64_components_mean_pool_all_metrics"),
+    Path("out/pass_2026-05-08/contrast_centered_cosine_full_4model"),
 ]
 
 TOP_LEVEL_FILES = [

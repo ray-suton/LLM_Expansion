@@ -1,0 +1,118 @@
+[
+  {
+    "model": "openai-community/gpt2",
+    "slug": "gpt2",
+    "status": "ok",
+    "started_at": "2026-05-08T16:04:24.159413+00:00",
+    "finished_at": "2026-05-08T16:04:27.906654+00:00",
+    "config": {
+      "model": "openai-community/gpt2",
+      "prompts": "prompt_suites/external_prompt_suite_stsb_agnews_words_512.jsonl",
+      "out_dir": "out/pass_2026-05-08/contrast_centered_cosine_full_4model/gpt2",
+      "metrics": [
+        "centered_cosine"
+      ],
+      "device": "cuda",
+      "max_length": 256,
+      "batch_size": 8,
+      "distance_block": 256,
+      "seed": 0,
+      "extraction_mode": "mean_pool",
+      "trust_remote_code": false,
+      "max_prompts": null,
+      "exact_length": null,
+      "include_embedding": true,
+      "include_final_transformer_output": true,
+      "capture_block_components": false
+    },
+    "prompt_count": 512,
+    "layer_count": 13
+  },
+  {
+    "model": "microsoft/Phi-4-mini-instruct",
+    "slug": "phi4mini",
+    "status": "ok",
+    "started_at": "2026-05-08T16:04:27.911747+00:00",
+    "finished_at": "2026-05-08T16:04:47.644602+00:00",
+    "config": {
+      "model": "microsoft/Phi-4-mini-instruct",
+      "prompts": "prompt_suites/external_prompt_suite_stsb_agnews_words_512.jsonl",
+      "out_dir": "out/pass_2026-05-08/contrast_centered_cosine_full_4model/phi4mini",
+      "metrics": [
+        "centered_cosine"
+      ],
+      "device": "cuda",
+      "max_length": 256,
+      "batch_size": 1,
+      "distance_block": 256,
+      "seed": 0,
+      "extraction_mode": "mean_pool",
+      "trust_remote_code": false,
+      "max_prompts": null,
+      "exact_length": null,
+      "include_embedding": true,
+      "include_final_transformer_output": true,
+      "capture_block_components": false
+    },
+    "prompt_count": 512,
+    "layer_count": 33
+  },
+  {
+    "model": "mistralai/Mistral-7B-v0.1",
+    "slug": "mistral7b",
+    "status": "ok",
+    "started_at": "2026-05-08T16:04:47.651709+00:00",
+    "finished_at": "2026-05-08T16:05:16.640023+00:00",
+    "config": {
+      "model": "mistralai/Mistral-7B-v0.1",
+      "prompts": "prompt_suites/external_prompt_suite_stsb_agnews_words_512.jsonl",
+      "out_dir": "out/pass_2026-05-08/contrast_centered_cosine_full_4model/mistral7b",
+      "metrics": [
+        "centered_cosine"
+      ],
+      "device": "cuda",
+      "max_length": 256,
+      "batch_size": 1,
+      "distance_block": 256,
+      "seed": 0,
+      "extraction_mode": "mean_pool",
+      "trust_remote_code": false,
+      "max_prompts": null,
+      "exact_length": null,
+      "include_embedding": true,
+      "include_final_transformer_output": true,
+      "capture_block_components": false
+    },
+    "prompt_count": 512,
+    "layer_count": 33
+  },
+  {
+    "model": "google/gemma-3-12b-pt",
+    "slug": "gemma3_12b",
+    "status": "ok",
+    "started_at": "2026-05-08T16:05:16.647571+00:00",
+    "finished_at": "2026-05-08T16:06:04.393048+00:00",
+    "config": {
+      "model": "google/gemma-3-12b-pt",
+      "prompts": "prompt_suites/external_prompt_suite_stsb_agnews_words_512.jsonl",
+      "out_dir": "out/pass_2026-05-08/contrast_centered_cosine_full_4model/gemma3_12b",
+      "metrics": [
+        "centered_cosine"
+      ],
+      "device": "cuda",
+      "max_length": 256,
+      "batch_size": 1,
+      "distance_block": 256,
+      "seed": 0,
+      "extraction_mode": "mean_pool",
+      "trust_remote_code": false,
+      "max_prompts": null,
+      "exact_length": null,
+      "include_embedding": true,
+      "include_final_transformer_output": true,
+      "capture_block_components": false
+    },
+    "prompt_count": 512,
+    "layer_count": 49
+  }
+]

@@ -119,6 +119,28 @@ for mean, median, min, and max.
 
 ## Latest Results Summary
 
+The newest centered-cosine policy is `contrast_center`: for each controlled
+comparison, both compared prompt groups share a centroid before cosine distance
+is computed. The full four-checkpoint pass is stored at:
+
+```text
+out/pass_2026-05-08/contrast_centered_cosine_full_4model/
+```
+
+Average final-layer contrast-centered gaps across GPT-2, Phi-4-mini,
+Mistral-7B, and Gemma-3-12B:
+
+| contrast | average control-minus-related gap |
+| --- | ---: |
+| STS-B low minus high similarity | 0.2730 |
+| AG News cross minus same topic | 0.1818 |
+| MIND random minus same category | 0.2254 |
+| SimLex random minus correlated words | 0.1127 |
+
+The regenerated paper figures are under `paper_scripts/figures/`, including
+`paper_scripts/figures/main_fig2_centered_cosine_results.png` and
+`paper_scripts/figures/appendix/appendix_centered_cosine_comparisons.png`.
+
 The strongest current AG News result is internal to
 `ag_news_random_64_stratified`. At the final layer, averaged across the four
 retained model representatives:
@@ -149,6 +171,8 @@ Current interpretation and graph artifacts:
 - `inspect_mean_pool.md`
 - `inspect_last_token.md`
 - `paper_scripts/mentor_report_current_results.md`
+- `paper_scripts/figures/main_fig2_centered_cosine_results.png`
+- `paper_scripts/figures/appendix/appendix_centered_cosine_comparisons.png`
 - `insepct_graphs/README.md`
 - `insepct_graphs/manifest.json`
 
