@@ -1,4 +1,41 @@
-# Prompt Distance Geometry
+# Metric Choice Determines Semantic Geometry in LLM Hidden States
+
+**Accepted at the Mechanistic Interpretability Workshop at ICML 2026
+(Seoul, South Korea).**
+
+This repository is the code, prompt-suite, and results package for the accepted
+workshop paper:
+
+**Metric Choice Determines Semantic Geometry in LLM Hidden States: A
+Measurement Study of Hidden-State Geometry**
+
+It does not include manuscript source or camera-ready assets; see
+`REPRODUCIBILITY_PACKAGE.md` for what is and is not packaged.
+
+## Paper at a Glance
+
+The paper tests three falsifiable hypotheses about layerwise hidden-state
+geometry in GPT-2, Phi-4-mini, Mistral-7B, and Gemma-3-12B:
+
+1. **Expansion.** Raw norms and raw pairwise L2 distances grow with depth
+   across prompt families.
+2. **Not semantic.** The same growth appears for incoherent and unrelated
+   controls, so raw expansion is not evidence of semantic separation. In the
+   32-vs-32 MIND diagnostic, the median raw-norm growth from the embedding layer
+   to the final layer across the four checkpoints is `31.5x` for meaningful
+   news prompts and `33.3x` for length-matched unigram-random controls from the
+   same word pool
+   (`out/pass_2026-05-05/mind_meaningful_vs_unigram_random_all_models/`).
+3. **Recoverable.** Sentence-, topic-, and category-level structure appears
+   under shared-centroid (contrast-centered) cosine distance, which is the
+   paper's primary semantic metric. The full four-checkpoint pass is in
+   `out/pass_2026-05-08/contrast_centered_cosine_full_4model/`.
+
+The takeaway is that the choice of metric, not the raw distance growth,
+determines whether hidden-state geometry reads as semantic structure. Raw norm
+and raw L2 are treated as expansion diagnostics only.
+
+## Overview
 
 This repo studies what layerwise distances and separations in transformer
 hidden states mean for controlled prompt suites. The current research question

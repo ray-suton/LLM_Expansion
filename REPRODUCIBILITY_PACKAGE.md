@@ -1,6 +1,6 @@
 # Reproducibility Package
 
-This package is a clean GitHub-uploadable snapshot for the prompt-distance geometry paper.
+This package is a clean GitHub-uploadable snapshot for the accepted ICML 2026 Mechanistic Interpretability Workshop paper, **Metric Choice Determines Semantic Geometry in LLM Hidden States: A Measurement Study of Hidden-State Geometry** (prompt-distance geometry).
 
 ## Included
 
