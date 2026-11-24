@@ -142,6 +142,11 @@ Required per-model files:
 - `pair_manifest.csv`
 - `plots/<pair_group>_<metric>_four_stats.png`
 
+`layerwise_pair_distances_long.csv` is written by every run but is omitted from
+this repository because of its size (it is reproducible from the prompt suite
+and `scripts/run_distance_extraction_pass.py`). Compact CSVs derived from it are
+under `results/derived/`.
+
 The active metrics are:
 
 - `raw_l2`
@@ -164,8 +169,9 @@ is computed. The full four-checkpoint pass is stored at:
 out/pass_2026-05-08/contrast_centered_cosine_full_4model/
 ```
 
-Average final-layer contrast-centered gaps across GPT-2, Phi-4-mini,
-Mistral-7B, and Gemma-3-12B:
+Average final-layer contrast-centered gaps (`mean_pool`) across GPT-2,
+Phi-4-mini, Mistral-7B, and Gemma-3-12B
+(`results/derived/contrast_centered_cosine_final_layer_gaps_full_4model.csv`):
 
 | contrast | average control-minus-related gap |
 | --- | ---: |
@@ -202,28 +208,25 @@ Other current findings:
 
 ## Inspect Artifacts
 
-Current interpretation and graph artifacts:
+Paper figures and the inspection graph pack:
 
-- `inspect.md`
-- `inspect_mean_pool.md`
-- `inspect_last_token.md`
-- `paper_scripts/mentor_report_current_results.md`
+- `paper_scripts/figures/main_fig1_broad_expansion.png`
 - `paper_scripts/figures/main_fig2_centered_cosine_results.png`
 - `paper_scripts/figures/appendix/appendix_centered_cosine_comparisons.png`
-- `insepct_graphs/README.md`
-- `insepct_graphs/manifest.json`
+- `graphs/inspect_graphs/README.md`
+- `graphs/inspect_graphs/manifest.json`
 
-The graph artifact directory is currently spelled `insepct_graphs/` because
-that is the generated April 29 artifact surface and zip name. Rename it only as
-an explicit cleanup pass.
+Manuscript source, progress notes, and the earlier `inspect*.md` interpretation
+notes are intentionally not part of this package; see
+`REPRODUCIBILITY_PACKAGE.md`.
 
 Graph pack layout:
 
-- `insepct_graphs/mean-pool/<model>/...`
-- `insepct_graphs/last-token/<model>/...`
-- `insepct_graphs/pca_layers/`
+- `graphs/inspect_graphs/mean-pool/<model>/...`
+- `graphs/inspect_graphs/last-token/<model>/...`
+- `graphs/inspect_graphs/pca_layers/`
 
-Key graph files:
+Key graph files (one set per model folder):
 
 - `ag_main_groups_random64.png`
 - `ag_random64_within_between.png`
@@ -240,11 +243,15 @@ Key graph files:
   inspect graph generation, and PCA visualization
 - `prompt_suites/`: generated JSONL prompt suites kept as reviewable inputs
 - `docs/`: workflow contracts, rules, and prompt-family design notes
-- `legacy/`: older one-off reproduction and plotting surfaces kept for
-  historical reference
-- `out/`: retained generated outputs
-- `paper_scripts/`: paper planning and result-synthesis notes
+- `out/`: retained compact generated outputs (summaries, manifests, plots)
+- `results/derived/`: compact CSVs derived from the omitted raw pairwise CSVs,
+  used to audit the paper tables and figures
+- `graphs/inspect_graphs/`: generated inspection graph pack
+- `paper_scripts/`: figure-generation scripts and the generated paper figures
+  under `paper_scripts/figures/`
 - `tests/`: regression tests for extraction modes and pair policies
+- `PACKAGE_MANIFEST.json`, `REPRODUCIBILITY_PACKAGE.md`: package file list and
+  notes on what is included and excluded
 
 ## Current Target Models
 
@@ -298,7 +305,9 @@ out/pass_2026-04-29/external_agnews_random64_full_model_distance_last_token`,
 `--date_tag 2026-04-29-external-agnews-random64-last-token`, and
 `--extraction_mode last_token` for the decoder-final-position baseline.
 
-Derive expansion rates from existing distance outputs:
+Derive expansion rates from existing distance outputs (this reads
+`layerwise_pair_distances_long.csv`, which is not shipped in this repository, so
+run the two distance passes above first):
 
 ```bash
 ./.venv/bin/python scripts/extract_expansion_rates.py \
